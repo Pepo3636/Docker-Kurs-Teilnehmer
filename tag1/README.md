@@ -12,7 +12,7 @@ Arbeitet zu zweit. Füllt die Tabelle nach der Einführung aus. Danach vergleich
 | Wie viele passen auf einen Rechner? | limitiert durch speicher | weniger limitiert also mehr |
 | Kann ein Windows-Programm auf einem Linux-Rechner laufen? | mit vm läuft alles | mit umwegen |
 
-Nennt eine Situation, in der ihr lieber eine VM nehmen würdet.
+Nennt eine Situation, in der ihr lieber eine VM nehmen würdet. WEnn man ein vollständigens Betriebssystem benötigt.
 
 ## Teil B: Docker Hub erkunden
 
