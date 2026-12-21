@@ -20,10 +20,19 @@ Programme bedienen welche ein älteres oder anderes Betriebssystem benötigen.
 Öffne https://hub.docker.com und such nach `nginx`.
 
 1. Woran erkennst du ein offizielles Image („Docker Official Image“)? Warum ist das wichtig?
+"official build of Nginx" z.b
 2. Wie oft wurde nginx heruntergeladen?
+1Mrd. +
 3. Such zusätzlich nach `mariadb` und `wordpress`. Sind das auch offizielle Images?
+Jo
 4. Such nach einem Image, das kein offizielles ist. Woran erkennst du den Unterschied?
+Der Herausgebeer ist genannt und "docker official Image" fehlt
 5. Öffne die Seite des offiziellen nginx-Images und such den Abschnitt „How to use this image“. Was steht dort?
+$ docker run --name some-nginx -v /some/content:/usr/share/nginx/html:ro -d nginx /// oder einfach "Dockerfile"
+FROM nginx
+COPY static-html-directory /usr/share/nginx/html
+
+
 
 ## Teil C: Tags und Versionen
 
