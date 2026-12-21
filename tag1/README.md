@@ -19,18 +19,18 @@ Programme bedienen welche ein älteres oder anderes Betriebssystem benötigen.
 
 Öffne https://hub.docker.com und such nach `nginx`.
 
-1. Woran erkennst du ein offizielles Image („Docker Official Image“)? Warum ist das wichtig?
+1. Woran erkennst du ein offizielles Image („Docker Official Image“)? Warum ist das wichtig?  
 "official build of Nginx" z.b
-2. Wie oft wurde nginx heruntergeladen?
+2. Wie oft wurde nginx heruntergeladen?  
 1Mrd. +
-3. Such zusätzlich nach `mariadb` und `wordpress`. Sind das auch offizielle Images?
+3. Such zusätzlich nach `mariadb` und `wordpress`. Sind das auch offizielle Images?  
 Jo
-4. Such nach einem Image, das kein offizielles ist. Woran erkennst du den Unterschied?
+4. Such nach einem Image, das kein offizielles ist. Woran erkennst du den Unterschied?  
 Der Herausgebeer ist genannt und "docker official Image" fehlt
-5. Öffne die Seite des offiziellen nginx-Images und such den Abschnitt „How to use this image“. Was steht dort?
-$ docker run --name some-nginx -v /some/content:/usr/share/nginx/html:ro -d nginx /// oder einfach "Dockerfile"
-FROM nginx
-COPY static-html-directory /usr/share/nginx/html
+5. Öffne die Seite des offiziellen nginx-Images und such den Abschnitt „How to use this image“. Was steht dort?  
+$ docker run --name some-nginx -v /some/content:/usr/share/nginx/html:ro -d nginx /// oder einfach "Dockerfile"  
+FROM nginx  
+COPY static-html-directory /usr/share/nginx/html  
 
 
 
@@ -50,9 +50,9 @@ Ein Image-Name besteht aus Name und Tag, getrennt durch einen Doppelpunkt: `ngin
 
 3. Welche Variante ist am kleinsten? Was bedeutet „alpine“?  
 3a. alpine hat 75mb
-4. Eine Versionsnummer wie `1.27.3` hat drei Teile. Was könnten die bedeuten?
+4. Eine Versionsnummer wie `1.27.3` hat drei Teile. Was könnten die bedeuten?  
 4a. 3x hat die Version ein Update bekommen
-5. Ein Kollege schreibt in alle Anleitungen nur `nginx` ohne Tag. Welches Problem bekommt er in einem Jahr?
+5. Ein Kollege schreibt in alle Anleitungen nur `nginx` ohne Tag. Welches Problem bekommt er in einem Jahr?  
 5a. in einem Jahr wird eine neue Version verfügbar sein die man damit automatisch lädt und es nicht mehr dieselbe ist
 
 ## Teil D: Der erste Test
