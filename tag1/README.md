@@ -10,7 +10,7 @@ Arbeitet zu zweit. Füllt die Tabelle nach der Einführung aus. Danach vergleich
 | Wie lange dauert der Start ungefähr? | solange das Betriebssystem installiert | sehr schnell |
 | Wie groß ist so etwas ungefähr? | 50-100gb ca | fast jarnüscht |
 | Wie viele passen auf einen Rechner? | limitiert durch speicher | weniger limitiert also mehr |
-| Kann ein Windows-Programm auf einem Linux-Rechner laufen? | mit vm läuft alles | nein |
+| Kann ein Windows-Programm auf einem Linux-Rechner laufen? | mit vm läuft alles | mit umwegen |
 
 Nennt eine Situation, in der ihr lieber eine VM nehmen würdet.
 
