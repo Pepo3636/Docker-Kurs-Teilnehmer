@@ -49,8 +49,11 @@ Ein Image-Name besteht aus Name und Tag, getrennt durch einen Doppelpunkt: `ngin
    ```
 
 3. Welche Variante ist am kleinsten? Was bedeutet „alpine“?
+3a. alpine hat 75mb
 4. Eine Versionsnummer wie `1.27.3` hat drei Teile. Was könnten die bedeuten?
+4a. 3x hat die Version ein Update bekommen
 5. Ein Kollege schreibt in alle Anleitungen nur `nginx` ohne Tag. Welches Problem bekommt er in einem Jahr?
+5a. in einem Jahr wird eine neue Version verfügbar sein die man damit automatisch lädt und es nicht mehr dieselbe ist
 
 ## Teil D: Der erste Test
 
