@@ -48,7 +48,7 @@ Ein Image-Name besteht aus Name und Tag, getrennt durch einen Doppelpunkt: `ngin
    docker images nginx
    ```
 
-3. Welche Variante ist am kleinsten? Was bedeutet „alpine“?
+3. Welche Variante ist am kleinsten? Was bedeutet „alpine“?  
 3a. alpine hat 75mb
 4. Eine Versionsnummer wie `1.27.3` hat drei Teile. Was könnten die bedeuten?
 4a. 3x hat die Version ein Update bekommen
