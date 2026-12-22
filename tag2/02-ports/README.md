@@ -9,7 +9,8 @@ docker run -d --name ohne-port nginx:1.27
 curl http://localhost:80
 ```
 
-Warum kommt keine Antwort, obwohl nginx im Container läuft?
+Warum kommt keine Antwort, obwohl nginx im Container läuft?  
+Weil wir keinen port eingerichtet haben im vorherigen Befehel.
 
 ## Aufgabe 2: Mit Port
 
@@ -19,8 +20,10 @@ curl http://localhost:8080
 ```
 
 1. Öffne die Seite auch im Browser über den Reiter „Ports“.
-2. Welche Zahl in `8080:80` gehört zum Host, welche zum Container?
-3. Zeig die Weiterleitung an:
+2. Welche Zahl in `8080:80` gehört zum Host, welche zum Container?  
+   8080 = Host :80 = Port
+4. 
+5. Zeig die Weiterleitung an:
 
    ```bash
    docker port mit-port
