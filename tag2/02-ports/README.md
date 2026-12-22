@@ -28,7 +28,9 @@ curl http://localhost:8080
    ```bash
    docker port mit-port
    docker ps
-   ```
+   ```  
+   80/tcp -> 0.0.0.0:8080
+   80/tcp -> [::]:8080
 
 ## Aufgabe 3: Mehrere Webserver
 
